@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es-MX"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LADERA — CORE 001</title>
+<meta name="description" content="CORE 001, la primera edición de LADERA. 10 piezas. Menos ruido. Más identidad.">
+<meta name="theme-color" content="#171717">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--ob:#171717;--bone:#F0EDE6;--mut:rgba(240,237,230,.66);--ln:rgba(240,237,230,.18);--serif:"Newsreader",Georgia,serif;--sans:Inter,system-ui,sans-serif;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+body{background:var(--ob);color:var(--bone);font:400 15px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ob);z-index:10}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--ob);border-bottom:1px solid var(--ln)}
+.hd{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font:500 22px var(--serif);letter-spacing:.1em;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 28px;border:1px solid var(--bone);background:var(--bone);color:var(--ob);font:600 13px var(--sans);letter-spacing:.08em;text-decoration:none;cursor:pointer;border-radius:0;transition:background .25s,color .25s}
+.btn:hover{background:transparent;color:var(--bone)}.btn.ghost{background:transparent;color:var(--bone)}.btn.ghost:hover{background:var(--bone);color:var(--ob)}.btn.sm{padding:10px 16px;font-size:12px}
+:focus-visible{outline:2px solid var(--bone);outline-offset:3px}
+.hero{position:relative;min-height:calc(100svh - 60px);display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 18%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(23,23,23,.94) 4%,rgba(23,23,23,.1) 60%)}
+.hero .in{position:relative;z-index:2;padding-bottom:44px;display:grid;gap:20px;justify-items:start}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.04}
+h1{font-size:clamp(44px,10vw,92px);letter-spacing:-.01em}h2{font-size:clamp(30px,5vw,48px);margin-bottom:18px}
+.lead{max-width:34ch;color:var(--mut);font-size:16px}.small{font-size:12px;letter-spacing:.14em;color:var(--mut)}
+section{padding:88px 0;border-top:1px solid var(--ln)}.hero{padding:0;border:0}
+.light{background:var(--bone);color:var(--ob);--mut:rgba(23,23,23,.66);--ln:rgba(23,23,23,.2)}
+.sub{max-width:52ch;color:var(--mut);font-family:var(--serif);font-size:19px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;border-top:1px solid var(--ln);padding-top:24px}
+.facts b{display:block;font:400 clamp(32px,6vw,52px)/1 var(--serif)}.facts span{font-size:13px;color:var(--mut)}
+.prods{display:grid;gap:64px;margin-top:40px}@media(min-width:820px){.prods{grid-template-columns:1fr 1fr;gap:48px}}
+.pimg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:22px}.pimg img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.prod h3{font:400 30px var(--serif)}.price{font:500 18px var(--sans);margin:4px 0 12px}.prod p{color:var(--mut);max-width:46ch}
+.row{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--ln);padding:12px 0;font-size:14px}.row span:first-child{color:var(--mut)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{padding:5px 12px;border:1px solid var(--ln);font-size:12px;text-decoration:none}a.chip:hover{border-color:var(--bone)}.chip.off{opacity:.35;text-decoration:line-through}
+.prod .btn{margin-top:18px}
+.det{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:36px}@media(min-width:820px){.det{grid-template-columns:repeat(4,1fr)}}
+.det img{width:100%;aspect-ratio:1;object-fit:cover}.det figcaption{font-size:13px;color:var(--mut);padding:8px 0}
+.f{display:grid;gap:18px;max-width:520px;margin-top:28px}.f label{display:grid;gap:6px;font-size:13px;color:var(--mut)}
+input,select{width:100%;padding:14px;background:transparent;border:1px solid var(--ln);border-radius:0;color:var(--bone);font:16px var(--sans)}select option{background:var(--ob)}
+.hp{position:absolute;left:-9999px}#msg{min-height:1.6em;font-size:14px}
+ol{padding-left:20px;display:grid;gap:8px;max-width:52ch;color:var(--mut)}
+footer{border-top:1px solid var(--ln);padding:56px 0 40px;font-size:13px;color:var(--mut)}footer .wrap{display:grid;gap:14px}footer details p{max-width:60ch;margin-top:8px}
+.js .rv{opacity:0;transform:translateY(12px);transition:opacity .9s,transform .9s}.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<header><div class="wrap hd"><a class="logo" href="#top">LADERA</a><a id="nav" class="btn sm" href="#acceso" data-t="nav_cta">Acceso anticipado</a></div></header>
+<main id="top">
+<section class="hero"><img src="img/hero.jpg" alt="Modelo con la playera Obsidian de LADERA frente a un muro de concreto"><div class="wrap in">
+<p class="small">CORE 001 · Edición limitada de 10 piezas</p>
+<h1>Menos ruido.<br>Más identidad.</h1>
+<p class="lead">Nuestra primera edición. Una playera esencial, diseñada para quienes encuentran fuerza en la simplicidad.</p>
+<a id="hcta" class="btn" href="#acceso" data-t="hero_cta">Acceder a CORE 001</a>
+<p id="est" class="small"></p></div></section>
+<section class="light"><div class="wrap"><h2 class="rv">CORE 001 es el punto de partida de LADERA.</h2>
+<p class="sub rv">Diez piezas, dos tonos y una sola idea: diseño sin elementos innecesarios.</p>
+<div class="facts rv"><div><b>10</b><span>piezas en total</span></div><div><b>2</b><span>tonos: Obsidian y Bone</span></div><div><b>S y M</b><span>2 y 3 piezas por color</span></div></div></div></section>
+<section id="productos"><div class="wrap"><h2 class="rv">Las piezas</h2><div id="prods" class="prods"></div></div></section>
+<section id="detalles"><div class="wrap"><h2 class="rv">Detalles</h2><p class="sub rv">Logotipo discreto al frente y un detalle en la manga.</p>
+<div class="det rv">
+<figure><img src="img/d-obsidian-front.jpg" alt="Logotipo LADERA al frente de la playera Obsidian" loading="lazy"><figcaption>Frente · Obsidian</figcaption></figure>
+<figure><img src="img/d-obsidian-sleeve.jpg" alt="Detalle de la manga de la playera Obsidian" loading="lazy"><figcaption>Manga · Obsidian</figcaption></figure>
+<figure><img src="img/d-bone-front.jpg" alt="Logotipo LADERA al frente de la playera Bone" loading="lazy"><figcaption>Frente · Bone</figcaption></figure>
+<figure><img src="img/d-bone-sleeve.jpg" alt="Detalle de la manga de la playera Bone" loading="lazy"><figcaption>Manga · Bone</figcaption></figure></div></div></section>
+<section id="acceso"><div class="wrap"><h2 class="rv">Entra primero.</h2>
+<p class="sub rv">Regístrate y recibirás primero la información de disponibilidad y compra. Por ahora no se cobra nada.</p>
+<form id="f" class="f rv"><label>Nombre<input name="nombre" autocomplete="name" required maxlength="80"></label>
+<label>WhatsApp<input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" placeholder="10 dígitos"></label>
+<label>Prenda de interés<select name="producto"><option>Playera Obsidian</option><option>Playera Bone</option><option>Ambas</option></select></label>
+<label>Talla<select name="talla"><option>M</option><option>S</option><option>Sin preferencia</option></select></label>
+<input class="hp" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Registrarme</button><p id="msg" role="status"></p></form></div></section>
+<section id="lanzamiento"><div class="wrap"><h2 id="lt" class="rv"></h2><div id="lb" class="rv"></div></div></section>
+</main>
+<footer><div class="wrap"><a class="logo" href="#top">LADERA</a><div id="ct"></div>
+<details><summary>Aviso de privacidad</summary><p>Usamos tu nombre y WhatsApp solo para avisarte del lanzamiento de CORE 001 y atender tu pedido. No los vendemos ni los compartimos con terceros. Para pedir que los eliminemos, escríbenos por Instagram o WhatsApp.</p></details>
+<p>© 2026 LADERA. Menos ruido. Más identidad.</p></div></footer>
+<script>
+/* ===== CONFIGURACIÓN: edita solo este bloque ===== */
+const CONFIG={
+ launchAt:"2026-12-03T20:00:00-06:00",  // apertura de venta (hora CDMX)
+ mode:"auto",        // "auto" = abre solo a launchAt · "waitlist" = forzar lista · "open" = forzar venta
+ whatsapp:"525623338564", // 52 + 10 dígitos (sin + ni espacios)
+ instagram:"ladera.wearmx", // usuario sin @
+ formEndpoint:"",    // URL /exec de Google Apps Script
+ pago:"", entrega:"",// texto que se mostrará al abrir la venta
+ products:[
+  {id:"obsidian",name:"Playera Obsidian",price:239,color:"Obsidian (negro)",img:"img/obsidian-flat.jpg",model:"img/hero.jpg",stock:{S:2,M:3},
+   desc:"La versión más sobria de CORE 001. Un básico atemporal que impone presencia desde la simplicidad. Logotipo discreto al frente, identidad de mayor formato en la espalda y detalle en manga."},
+  {id:"bone",name:"Playera Bone",price:239,color:"Bone (hueso) · Logotipo Obsidian",img:"img/bone-flat.jpg",model:"img/bone-model.jpg",stock:{S:2,M:3},
+   desc:"Una interpretación limpia y versátil de CORE 001. El contraste entre Bone y Obsidian aporta carácter sin perder la esencia minimalista. Logotipo discreto al frente, identidad de mayor formato en la espalda y detalle en manga."}
+ ]};
+/* ================================================= */
+const $=s=>document.querySelector(s),C=CONFIG,tz="America/Mexico_City",L=new Date(C.launchAt);
+const isOpen=C.mode==="open"||(C.mode==="auto"&&Date.now()>=L);
+const when=L.toLocaleDateString("es-MX",{weekday:"long",day:"numeric",month:"long",timeZone:tz}).replace(",","")+", "+L.toLocaleTimeString("es-MX",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:tz})+" h";
+const wa=m=>C.whatsapp?`https://wa.me/${C.whatsapp}?text=${encodeURIComponent(m)}`:"";
+const track=(e,p={})=>{try{window.gtag&&gtag("event",e,p);window.fbq&&fbq("trackCustom",e,p);window.plausible&&plausible(e,{props:p})}catch(_){}};
+document.addEventListener("click",e=>{const t=e.target.closest("[data-t]");if(t)track(t.dataset.t,{item:t.dataset.i||""});const p=e.target.closest("[data-prod]");if(p){const s=$("select[name=producto]");[...s.options].forEach(o=>{if(o.text===p.dataset.prod)s.value=o.value})}});
+$("#est").textContent=isOpen?"La venta está abierta":"Aún no está a la venta · Abre el "+when;
+if(isOpen){$("#acceso").hidden=true;$("#nav").textContent="Ver piezas";$("#nav").href="#productos";$("#hcta").textContent="Ver CORE 001";$("#hcta").href="#productos"}
+$("#prods").innerHTML=C.products.map(p=>{
+ const tot=Object.values(p.stock).reduce((a,b)=>a+b,0);
+ const chips=Object.entries(p.stock).map(([s,n])=>{const u=isOpen&&n>0?wa(`Hola, quiero la ${p.name} talla ${s} (CORE 001).`):"";
+  return u?`<a class="chip" href="${u}" target="_blank" rel="noopener" data-t="whatsapp_click" data-i="${p.id}-${s}">${s} · ${n}</a>`:`<span class="chip${n?"":" off"}">${s} · ${n}</span>`}).join("");
+ return `<article class="prod rv"><div class="pimg"><img src="${p.model}" alt="${p.name} puesta" loading="lazy"><img src="${p.img}" alt="${p.name}, vista frontal" loading="lazy"></div>
+ <h3>${p.name}</h3><p class="price">$${p.price} MXN</p><p>${p.desc}</p>
+ <div class="row"><span>Color</span><span>${p.color}</span></div><div class="row"><span>Tallas · piezas</span><div class="chips">${chips}</div></div>
+ <div class="row"><span>Disponibilidad</span><span>${tot>0?tot+" piezas":"Agotada"}</span></div>
+ ${isOpen?(C.whatsapp?'<p class="small" style="margin-top:12px">Elige tu talla para pedir por WhatsApp.</p>':""):`<a class="btn ghost" href="#acceso" data-prod="${p.name}" data-t="product_click" data-i="${p.id}">Me interesa</a>`}</article>`}).join("");
+if(isOpen){$("#lt").textContent="Cómo pedir";$("#lb").innerHTML=`<ol><li>Elige tu pieza y tu talla.</li><li>Escríbenos por WhatsApp con el mensaje ya preparado.</li><li>Confirmamos tu pedido por ahí.</li></ol>${C.pago?`<p class="row"><span>Pago</span><span>${C.pago}</span></p>`:""}${C.entrega?`<p class="row"><span>Entrega</span><span>${C.entrega}</span></p>`:""}`}
+else{$("#lt").textContent="Apertura de venta";$("#lb").innerHTML=`<p class="sub">${when[0].toUpperCase()+when.slice(1)}. Quienes estén en la lista recibirán primero la información de disponibilidad y compra.</p>`}
+$("#ct").innerHTML=[C.instagram&&`<a href="https://instagram.com/${C.instagram}" target="_blank" rel="noopener" data-t="instagram_click">Instagram @${C.instagram}</a>`,C.whatsapp&&`<a href="${wa("Hola, me interesa LADERA CORE 001.")}" target="_blank" rel="noopener" data-t="whatsapp_click" data-i="footer">WhatsApp</a>`].filter(Boolean).join(" · ");
+$("#f").addEventListener("submit",async e=>{e.preventDefault();const f=e.target,m=$("#msg"),d=Object.fromEntries(new FormData(f));if(d.web)return;delete d.web;
+ const u=new URLSearchParams(location.search);d.utm_source=u.get("utm_source")||"";d.utm_campaign=u.get("utm_campaign")||"";d.referrer=document.referrer;
+ if(!C.formEndpoint){m.textContent="Modo revisión: el formulario aún no está conectado a la hoja de cálculo, así que no se guardó ningún dato.";return}
+ m.textContent="Enviando…";
+ try{const r=await fetch(C.formEndpoint,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d)});const j=await r.json();if(!j.ok)throw 0;
+  m.textContent=`Listo, ${d.nombre.split(" ")[0]}. Estás en la lista. Te escribiremos primero con la disponibilidad y la compra.`;f.reset();track("lead_submit",{item:d.producto})}
+ catch(_){m.textContent="No se pudo registrar tu información. Inténtalo de nuevo en un momento."}});
+document.documentElement.classList.add("js");
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll(".rv").forEach(n=>io.observe(n));
+</script></body></html>
