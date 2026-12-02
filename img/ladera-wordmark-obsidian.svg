@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="600" viewBox="0 0 2400 600">
+  <title>LADERA wordmark</title>
+  <desc>Editable LADERA wordmark set in Inter Display SemiBold.</desc>
+  <rect width="2400" height="600" fill="none"/>
+  <text x="1200" y="390" text-anchor="middle"
+        font-family="Inter Display, Inter, sans-serif"
+        font-size="300" font-weight="600" letter-spacing="2"
+        fill="#171717">LADERA</text>
+</svg>

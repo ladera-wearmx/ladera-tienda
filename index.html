@@ -16,7 +16,7 @@ img{display:block;max-width:100%;height:auto}a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--ob);border-bottom:1px solid var(--ln)}
 .hd{display:flex;justify-content:space-between;align-items:center;height:60px}
-.logo{font:500 22px var(--serif);letter-spacing:.1em;text-decoration:none}
+.logo{text-decoration:none}.logo svg{display:block;height:22px;width:auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 28px;border:1px solid var(--bone);background:var(--bone);color:var(--ob);font:600 13px var(--sans);letter-spacing:.08em;text-decoration:none;cursor:pointer;border-radius:0;transition:background .25s,color .25s}
 .btn:hover{background:transparent;color:var(--bone)}.btn.ghost{background:transparent;color:var(--bone)}.btn.ghost:hover{background:var(--bone);color:var(--ob)}.btn.sm{padding:10px 16px;font-size:12px}
 :focus-visible{outline:2px solid var(--bone);outline-offset:3px}
@@ -48,7 +48,7 @@ footer{border-top:1px solid var(--ln);padding:56px 0 40px;font-size:13px;color:v
 .js .rv{opacity:0;transform:translateY(12px);transition:opacity .9s,transform .9s}.js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}}
 </style></head><body>
-<header><div class="wrap hd"><a class="logo" href="#top">LADERA</a><a id="nav" class="btn sm" href="#acceso" data-t="nav_cta">Acceso anticipado</a></div></header>
+<header><div class="wrap hd"><a class="logo" href="#top"><svg viewBox="0 0 2400 600" role="img" aria-label="LADERA"><text x="1200" y="390" text-anchor="middle" font-family="Inter Display, Inter, sans-serif" font-size="300" font-weight="600" letter-spacing="2" fill="#F0EDE6">LADERA</text></svg></a><a id="nav" class="btn sm" href="#acceso" data-t="nav_cta">Acceso anticipado</a></div></header>
 <main id="top">
 <section class="hero"><img src="img/hero.jpg" alt="Modelo con la playera Obsidian de LADERA frente a un muro de concreto"><div class="wrap in">
 <p class="small">CORE 001 · Edición limitada de 10 piezas</p>
@@ -76,7 +76,7 @@ footer{border-top:1px solid var(--ln);padding:56px 0 40px;font-size:13px;color:v
 <button class="btn" type="submit">Registrarme</button><p id="msg" role="status"></p></form></div></section>
 <section id="lanzamiento"><div class="wrap"><h2 id="lt" class="rv"></h2><div id="lb" class="rv"></div></div></section>
 </main>
-<footer><div class="wrap"><a class="logo" href="#top">LADERA</a><div id="ct"></div>
+<footer><div class="wrap"><a class="logo" href="#top"><svg viewBox="0 0 2400 600" role="img" aria-label="LADERA"><text x="1200" y="390" text-anchor="middle" font-family="Inter Display, Inter, sans-serif" font-size="300" font-weight="600" letter-spacing="2" fill="#F0EDE6">LADERA</text></svg></a><div id="ct"></div>
 <details><summary>Aviso de privacidad</summary><p>Usamos tu nombre y WhatsApp solo para avisarte del lanzamiento de CORE 001 y atender tu pedido. No los vendemos ni los compartimos con terceros. Para pedir que los eliminemos, escríbenos por Instagram o WhatsApp.</p></details>
 <p>© 2026 LADERA. Menos ruido. Más identidad.</p></div></footer>
 <script>
@@ -87,7 +87,7 @@ const CONFIG={
  whatsapp:"525623338564", // 52 + 10 dígitos (sin + ni espacios)
  instagram:"ladera.wearmx", // usuario sin @
  formEndpoint:"",    // URL /exec de Google Apps Script
- pago:"", entrega:"",// texto que se mostrará al abrir la venta
+ pago:"Transferencia o efectivo", entrega:"Se recoge en Zumpango centro",// texto que se mostrará al abrir la venta
  products:[
   {id:"obsidian",name:"Playera Obsidian",price:239,color:"Obsidian (negro)",img:"img/obsidian-flat.jpg",model:"img/hero.jpg",stock:{S:2,M:3},
    desc:"La versión más sobria de CORE 001. Un básico atemporal que impone presencia desde la simplicidad. Logotipo discreto al frente, identidad de mayor formato en la espalda y detalle en manga."},
